@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Image Converter local input/output files
+image-converter/python/input/*
+!image-converter/python/input/.gitkeep
+image-converter/python/output/*
+!image-converter/python/output/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
